@@ -1,5 +1,8 @@
 # ⚡ extramojo ⚡
 
+[![Used by](https://mojourney.dev/badge/ExtraMojo/ExtraMojo/used-by.svg)](https://mojourney.dev/repos/ExtraMojo/ExtraMojo#used-by)
+[![Mojo version](https://mojourney.dev/badge/ExtraMojo/ExtraMojo/mojo.svg)](https://mojourney.dev/repos/ExtraMojo/ExtraMojo)
+
 Extra functionality to extend the Mojo std lib.
 
 ## Documentation and Examples
